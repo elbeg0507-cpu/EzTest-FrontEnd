@@ -1,0 +1,9 @@
+@import './base.css';
+
+#app {
+  position: absolute;
+  inset: 0;
+  font-weight: normal;
+  outline: 1px solid green;
+}
+
